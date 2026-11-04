@@ -1,5 +1,7 @@
 # meikiocr-web
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 Browser-local Japanese OCR built from [MeikiOCR](https://github.com/rtr46/meikiocr)'s
 published ONNX models, running on ONNX Runtime Web (WASM baseline), with optional
 [MeikiPop](https://github.com/rtr46/meikipop)-compatible paragraph layout and
